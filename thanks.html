@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>High Code - Разработка сайтов, лендингов и интернет-магазинов</title>
+    <title>Разработка сайтов, лендингов и интернет-магазинов</title>
   <link rel="icon" href="favicon.svg"><link href="style.css" rel="stylesheet"></head>
   <body
     x-data="{ page: 'home', 'darkMode': true, 'stickyMenu': false, 'navigationOpen': false, 'scrollTop': false }"
@@ -49,13 +49,13 @@
     >
       <nav>
         <ul class="tc _o sf yo cg ep">
-          <li><a href="/#about" class="xl">О компании</a></li>
+          <li><a href="/#about" class="xl">Обо мне</a></li>
           <li><a href="/#price" class="xl">Цены</a></li>
           <li><a href="/#case" class="xl">Портфолио</a></li>
           <li><a href="/#reviews" class="xl">Отзывы</a></li>
         </ul>
       </nav>
-        <a href="/#contact" :class="{ 'hh/[0.15]' : page === 'home', 'sh' : page === 'home' && stickyMenu }" class="lk gh dk rg tc wf xf _l gi hi header-butt">Связаться с нами</a>
+        <a href="/#contact" :class="{ 'hh/[0.15]' : page === 'home', 'sh' : page === 'home' && stickyMenu }" class="lk gh dk rg tc wf xf _l gi hi header-butt">Связаться со мной</a>
       </div>
     </div>
   </div>
@@ -72,7 +72,7 @@
             <div class="animate_left jn/2">
               <h1 class="fk vj zp or kk wm wb">Ваша заявка успешно отправлена!</h1>
               <p class="fq">
-                Спасибо, что обратились к нам. Ваша заявка успешно принята, и мы свяжемся с вами в самое ближайшее время! 
+                Спасибо за обращение. Я получил ваши данные и свяжусь с вами в самое ближайшее время!
               </p>
 
               <div class="tc tf yo zf mb">
@@ -101,7 +101,11 @@
       </div>
 
       <div class="animate_top">
-        <p>&copy; 2026 High Code</p>
+        <p>&copy; <span id="year"></span> High Code</p>
+
+        <script>
+          document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
       </div>
     </div>
     <!-- Footer Bottom -->
