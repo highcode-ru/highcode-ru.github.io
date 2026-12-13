@@ -1719,7 +1719,11 @@
       </div>
 
       <div class="animate_top">
-        <p>&copy; highcode-ru.github.io</p>
+       <p>&copy; <span id="year"></span> High Code</p>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
       </div>
     </div>
     <!-- Footer Bottom -->
